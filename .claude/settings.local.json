@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"d:\\\\Memon perfumes\\\\src\\\\assets\" -Force; Get-ChildItem \"d:\\\\Memon perfumes\" -Force | Where-Object { !$_.PSIsContainer } | Select-Object Name)"
+    ]
+  }
+}
